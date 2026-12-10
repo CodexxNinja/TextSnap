@@ -1,0 +1,2 @@
+# TextSnap
+Snap. Extract. Save.
